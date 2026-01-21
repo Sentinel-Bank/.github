@@ -1,0 +1,32 @@
+name: 💾[EPIC-0.0] TEMPLATE — DADOS
+description: Banco de dados, cache e migrações
+labels: ["domain:data"]
+body:
+  - type: textarea
+    attributes:
+      label: 🎯 Objetivo de Dados
+    validations:
+      required: true
+
+  - type: dropdown
+    attributes:
+      label: 🧩 Subdomínio
+      options:
+        - MySQL
+        - Redis
+        - Migrações
+        - Backup
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: 🛠️ Escopo Técnico
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: ✅ Critérios de Aceite
+    validations:
+      required: true

@@ -1,0 +1,32 @@
+name: 🧠[EPIC-0.0] TEMPLATE — CORE BANKING
+description: Funcionalidades bancárias centrais
+labels: ["domain:core-banking"]
+body:
+  - type: textarea
+    attributes:
+      label: 🎯 Objetivo do Core Banking
+    validations:
+      required: true
+
+  - type: dropdown
+    attributes:
+      label: 🧩 Subdomínio
+      options:
+        - Contas
+        - Saldos
+        - Transações
+        - Ledger
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: 📊 Regras de Negócio
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: ✅ Critérios de Aceite
+    validations:
+      required: true

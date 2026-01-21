@@ -1,0 +1,38 @@
+name: 🔐 [EPIC-0.0] TEMPLATE — SEGURANÇA
+description: Tarefas relacionadas à segurança, criptografia, autenticação e compliance
+labels: ["domain:security"]
+body:
+  - type: textarea
+    attributes:
+      label: 🎯 Objetivo de Segurança
+      description: Descreva claramente o objetivo desta tarefa de segurança
+    validations:
+      required: true
+
+  - type: dropdown
+    attributes:
+      label: 🧩 Subdomínio
+      options:
+        - Criptografia
+        - Vault
+        - Autenticação
+        - Autorização
+        - LGPD / Compliance
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: 🛠️ Escopo
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: ⚠️ Riscos Identificados
+
+  - type: textarea
+    attributes:
+      label: ✅ Critérios de Aceite
+    validations:
+      required: true

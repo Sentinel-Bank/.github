@@ -1,0 +1,32 @@
+name: 🌐[EPIC-0.0] TEMPLATE — API / BACKEND
+description: Desenvolvimento backend e APIs
+labels: ["domain:backend"]
+body:
+  - type: textarea
+    attributes:
+      label: 🎯 Objetivo da API / Backend
+    validations:
+      required: true
+
+  - type: dropdown
+    attributes:
+      label: 🧩 Subdomínio
+      options:
+        - Spring Boot
+        - Controllers
+        - Services
+        - DTOs
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: 🛠️ Escopo Técnico
+    validations:
+      required: true
+
+  - type: textarea
+    attributes:
+      label: ✅ Critérios de Aceite
+    validations:
+      required: true
