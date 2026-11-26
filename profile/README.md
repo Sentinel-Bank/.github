@@ -1,200 +1,178 @@
-<table align="center">
-  <tr>
-    <td align="center" width="120">
-      <a href="https://sentinelbank.com.br" target="_blank">
-        <img
-          src="./assets/android-chrome-192x192.png"
-          width="192"
-          alt="Sentinel Bank Logo"
-        />
-      </a>
-    </td>
-    <td align="left">
-  <h1 style="margin: 0;">Sentinel Bank</h1>
-  <p>
-    <strong>Secure, Scalable and Decentralized Financial Technology</strong><br/>
-    Organização de tecnologia focada no desenvolvimento de soluções financeiras digitais, híbridas e descentralizadas.
-  </p>
-</td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://sentrifinance.com.br" target="_blank">
+    <img
+      src="./assets/Sentri-Finance-New/Sentri Finance_Template.webp"
+      alt="Sentri Finance — Percepção, Direção e Crescimento"
+      width="100%"
+    />
+  </a>
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Industry-Fintech-blue"/>
-  <img src="https://img.shields.io/badge/Security-Security%20by%20Design-success"/>
-  <img src="https://img.shields.io/badge/Architecture-Clean%20Architecture%20%7C%20DDD-informational"/>
-  <img src="https://img.shields.io/badge/Focus-Crypto%20%26%20Digital%20Finance-blueviolet"/>
-</p>
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Setor-Fintech-0d6efd?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Produto-SaaS%20Financeiro-0dcaf0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Arquitetura-Clean%20Architecture%20%7C%20DDD-6610f2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Segurança-Security%20by%20Design-198754?style=for-the-badge"/>
+</div>
 
 ---
 
 ## Sobre o Sentinel
 
-O **Sentinel** é uma organização de engenharia de software com atuação no setor **Fintech**, dedicada ao desenvolvimento de **plataformas financeiras seguras, escaláveis e resilientes**.
+A **Sentinel Fintech Soluções** é uma empresa de engenharia de software especializada no desenvolvimento de **plataformas financeiras seguras, escaláveis e centradas no usuário**.
 
-A organização atua no design e implementação de soluções modernas para o ecossistema financeiro digital, conectando sistemas tradicionais a arquiteturas descentralizadas e híbridas, sempre alinhada a boas práticas técnicas, regulatórias e operacionais.
+Fundada por engenheiros com experiência em segurança da informação, arquitetura de software e infraestrutura crítica, a Sentinel atua na interseção entre **tecnologia financeira**, **segurança por design** e **experiência do usuário**, entregando produtos que combinam robustez técnica com usabilidade real.
 
-### Principais frentes de atuação
-- Plataformas financeiras híbridas (CeFi / DeFi)
-- Sistemas bancários digitais
-- Exchanges e infraestrutura para criptoativos
-- APIs financeiras seguras
-- Observabilidade, automação e auditoria de sistemas críticos
+### Missão
 
----
+Desenvolver soluções financeiras digitais que empoderem pessoas e empresas a tomarem decisões mais inteligentes, com **segurança**, **clareza** e **controle** sobre sua vida financeira.
 
-## Missão
+### Visão
 
-Desenvolver tecnologia financeira **segura, confiável e sustentável**, conectando inovação técnica, segurança da informação e engenharia de software de alto nível.
+Ser referência nacional em **engenharia de software financeiro**, reconhecida pela excelência técnica, pela segurança dos seus sistemas e pelo impacto real na vida dos usuários.
 
----
+### Valores
 
-## Visão
-
-Ser referência em **engenharia de software financeiro**, segurança e arquitetura de sistemas para fintechs, bancos digitais e plataformas de ativos digitais.
+| | |
+|---|---|
+| **Segurança em primeiro lugar** | Cada decisão técnica é avaliada sob a ótica de segurança e proteção de dados |
+| **Engenharia de qualidade** | Clean Architecture, DDD e boas práticas como fundamento — não como opcional |
+| **Transparência** | Comunicação direta com usuários, parceiros e reguladores |
+| **Impacto real** | Soluções que resolvem problemas concretos, não apenas tecnologia pela tecnologia |
 
 ---
 
-## Pilares Tecnológicos
+## Produto — Sentri Finance
 
-- Security by Design
-- Clean Architecture e Domain-Driven Design
-- Alta escalabilidade e resiliência
-- Observabilidade e monitoramento contínuo
-- Automação de infraestrutura e pipelines
-- Governança técnica e documentação
-- Experiência do usuário aplicada a sistemas críticos
+<div align="center">
+  <a href="https://sentrifinance.com.br" target="_blank">
+    <img src="./assets/Sentri-Finance-New/Sentri Finance_Horizontal.webp" width="420" alt="Sentri Finance"/>
+  </a>
+  <br/><br/>
+  <strong>SaaS de Gestão Financeira Pessoal Unificada</strong><br/>
+  <em>Percepção, Direção e Crescimento</em>
+</div>
 
----
+<br/>
 
-## Tecnologias
+O **Sentri Finance** é uma plataforma SaaS de gestão financeira pessoal que unifica contas, investimentos e metas em um único ambiente, oferecendo visão completa e inteligente da vida financeira do usuário.
 
-### Back-End
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42"/>
-</p>
+### Funcionalidades Principais
 
-### Front-End
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42"/>
-</p>
+- Consolidação de contas e cartões em painel único
+- Controle de receitas, despesas e orçamentos
+- Acompanhamento de metas e investimentos
+- Relatórios e análises financeiras personalizadas
+- Alertas inteligentes e insights acionáveis
 
-### Bancos de Dados & Cache
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="42"/>
-</p>
+### Plataformas Disponíveis
 
-### DevOps & Infraestrutura
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="26"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vault/vault-original.svg" height="26"/>
-</p>
-
-### Segurança
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oauth/oauth-original.svg" width="42"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/json/json-original.svg" width="42"/>
-</p>
-
----
-
-## Visão de Arquitetura
-
-```mermaid
-flowchart LR
-  Client[Client / Front-End]
-  API[API Gateway]
-  App[Application Layer]
-  Domain[Domain Layer]
-  Infra[Infrastructure Layer]
-  DB[(Databases)]
-  Obs[Security & Observability]
-
-  Client --> API
-  API --> App
-  App --> Domain
-  Domain --> Infra
-  Infra --> DB
-
-  API --> Obs
-  App --> Obs
-  Domain --> Obs
-```
-## 📊 Estatísticas do GitHub
-<p align="center">
-  <img src="https://img.shields.io/github/stars/Sentinel-Bank/Sentinel-Bank?style=for-the-badge&color=1f6feb" />
-  <img src="https://img.shields.io/github/issues/Sentinel-Bank/Sentinel-Bank?style=for-the-badge&color=0e75b6" />
-  <img src="https://img.shields.io/github/forks/Sentinel-Bank/Sentinel-Bank?style=for-the-badge&color=2ea043" />
-  <img src="https://img.shields.io/github/license/Sentinel-Bank/Sentinel-Bank?style=for-the-badge&color=8b949e" />
-</p>
-
----
-
-## Membros da Equipe
-
-<table align="center" width="100%" cellspacing="0" cellpadding="0">
-
-  <!-- Raul -->
+<table align="center">
   <tr>
-    <td>
-      <table width="100%" cellpadding="12" cellspacing="0" style="border:1px solid #30363d; border-radius:12px;">
+    <td align="center" width="200">
+      <a href="https://sentrifinance.com.br" target="_blank">
+        <img src="./assets/Sentri-Finance-New/img_web_page.webp" width="64" alt="Web Page"/>
+        <br/><strong>Web Page</strong><br/>
+        <sub><a href="https://sentrifinance.com.br">sentrifinance.com.br</a></sub>
+      </a>
+    </td>
+    <td align="center" width="200">
+      <a href="https://app.sentrifinance.com.br" target="_blank">
+        <img src="./assets/Sentri-Finance-New/favicon_io/android-chrome-512x512.png" width="64" alt="App Mobile PWA"/>
+        <br/><strong>App PWA</strong><br/>
+        <sub>Instalação via navegador<br/><a href="https://app.sentrifinance.com.br">app.sentrifinance.com.br</a></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Fundadores
+
+<table width="100%" cellspacing="0" cellpadding="0">
+
+  <tr>
+    <td style="padding: 12px 0;">
+      <table width="100%" cellpadding="16" cellspacing="0" style="border:1px solid #21262d; border-radius:12px; background:#0d1117;">
         <tr>
-          <td align="center" width="140">
+          <td align="center" width="130">
             <img
-              src="assets/Raul_Perfil_LikedIn.jpeg"
+              src="assets/devs/Raul_Sentinel_Perfil.png"
               width="96"
               height="96"
               alt="Raul Melo"
-              style="object-fit:cover; border-radius:8px;"
+              style="object-fit:cover; border-radius:50%; border: 2px solid #0dcaf0;"
             />
           </td>
           <td align="left">
-            <strong>Raul Melo</strong><br/>
-            <em>Founder & Software Engineer</em><br/><br/>
-            Back-End • Arquitetura • Cibersecurity • DevOps<br/>
-            Java • Spring Boot • Sistemas Financeiros<br/><br/>
-            <a href="https://github.com/Raul-Melo">GitHub</a> •
-            <a href="https://linkedin.com/in/raul-fernandes-silva-melo-0734403a3">LinkedIn</a>
+            <strong>Raul Melo</strong> &nbsp;<code>CEO & Fundador</code><br/>
+            <em>Arquiteto de Segurança e Software</em><br/><br/>
+            Segurança da Informação · Arquitetura de Software · Back-End · DevOps<br/>
+            Java · Spring Boot · Sistemas Financeiros Críticos<br/><br/>
+            <a href="https://github.com/Raul-Melo">GitHub</a> &nbsp;·&nbsp;
+            <a href="https://linkedin.com/in/raul-fernandes-silva-melo-0734403a3">LinkedIn</a> &nbsp;·&nbsp;
+            <a href="mailto:raul.sentinel@sentrifinance.com.br">raul.sentinel@sentrifinance.com.br</a>
           </td>
         </tr>
       </table>
     </td>
   </tr>
 
-  <tr><td height="16"></td></tr>
+  <tr><td height="12"></td></tr>
 
-  <!-- Alexandre -->
   <tr>
-    <td>
-      <table width="100%" cellpadding="12" cellspacing="0" style="border:1px solid #30363d; border-radius:12px;">
+    <td style="padding: 12px 0;">
+      <table width="100%" cellpadding="16" cellspacing="0" style="border:1px solid #21262d; border-radius:12px; background:#0d1117;">
         <tr>
-          <td align="center" width="140">
+          <td align="center" width="130">
             <img
-              src="assets/Alexandre_Perfil_Dev.jpeg"
+              src="assets/devs/Alexandre_Sentinel_Perfil.png"
               width="96"
               height="96"
-              alt="Alexandre"
-              style="object-fit:cover; border-radius:8px;"
+              alt="Alexandre Rezende"
+              style="object-fit:cover; border-radius:50%; border: 2px solid #0dcaf0;"
             />
           </td>
           <td align="left">
-            <strong>Alexandre</strong><br/>
-            <em>Full Stack Developer</em><br/><br/>
-            Front-End • Back-End • Suporte Técnico<br/>
-            Java • React • Integrações<br/><br/>
-            <a href="https://github.com/AlexandreR84">GitHub</a> •
-            <a href="https://www.linkedin.com/in/alexandre-rezende-663367290/">LinkedIn</a>
+            <strong>Alexandre Rezende</strong> &nbsp;<code>CLO & Fundador</code><br/>
+            <em>Arquiteto de Infraestrutura, Redes e SRE</em><br/><br/>
+            Infraestrutura · Redes · Confiabilidade de Sistemas · Cloud<br/>
+            Kubernetes · Terraform · Vault · Observabilidade<br/><br/>
+            <a href="https://github.com/AlexandreR84">GitHub</a> &nbsp;·&nbsp;
+            <a href="https://www.linkedin.com/in/alexandre-rezende-663367290/">LinkedIn</a> &nbsp;·&nbsp;
+            <a href="mailto:alexandre.rezende@sentrifinance.com.br">alexandre.rezende@sentrifinance.com.br</a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <tr><td height="12"></td></tr>
+
+  <tr>
+    <td style="padding: 12px 0;">
+      <table width="100%" cellpadding="16" cellspacing="0" style="border:1px solid #21262d; border-radius:12px; background:#0d1117;">
+        <tr>
+          <td align="center" width="130">
+            <img
+              src="assets/devs/Ilto_Sentinel_Perfil.png"
+              width="96"
+              height="96"
+              alt="Ilto Martins"
+              style="object-fit:cover; border-radius:50%; border: 2px solid #0dcaf0;"
+            />
+          </td>
+          <td align="left">
+            <strong>Ilto Martins</strong> &nbsp;<code>CTO & Fundador</code><br/>
+            <em>Arquiteto e Engenheiro de Software</em><br/><br/>
+            Engenharia de Software · Arquitetura de Sistemas · Full Stack<br/>
+            Java · Spring · React · TypeScript · Design de APIs<br/><br/>
+            <a href="https://github.com/IltoMartinsNavesNeto">GitHub</a> &nbsp;·&nbsp;
+            <a href="https://www.linkedin.com/in/iltomartinsnavesneto/">LinkedIn</a> &nbsp;·&nbsp;
+            <a href="mailto:ilto.martins@sentrifinance.com.br">ilto.martins@sentrifinance.com.br</a>
           </td>
         </tr>
       </table>
@@ -203,126 +181,55 @@ flowchart LR
 
 </table>
 
-
-
-## Organização das Equipes
-
-O Sentinel Bank é estruturado em **equipes técnicas especializadas**, que atuam de forma colaborativa para entregar soluções completas e seguras.
-
 ---
 
-<table align="center">
-  <tr>
-    <td align="center" width="120">
-        <img
-          src="assets/Sentinel_Devs_Logo_Transparente.png"
-          width="192"
-          alt="Developers Team"
-        />
-    </td>
-    <td align="left">
-      <h1 style="margin: 0;">Back-End Dev Team</h1>
-    </td>
-  </tr>
-</table>
+## Conformidade e Compliance
 
-Responsável pelo desenvolvimento de software, regras de negócio e arquitetura de sistemas financeiros.
+O Sentri Finance opera em conformidade com **LGPD**, **GDPR**, **ISO 27001** e as melhores práticas de privacidade de dados — garantindo proteção, transparência e controle ao usuário em todas as etapas do tratamento de informações.
 
-**Atuação:**
-
-* APIs REST e GraphQL
-* Sistemas financeiros e bancários
-* Regras de negócio críticas
-* Arquitetura e Clean Code
-* Integrações e criptografia
-
----
-
-<table align="center">
-  <tr>
-    <td align="center" width="120">
-        <img
-          src="assets/Sentinel_DevOps_Logo_Transparente.png"
-          width="192"
-          alt="Sentinel DevOps Team"
-        />
-    </td>
-    <td align="left">
-      <h1 style="margin: 0;">DevOps Team</h1>
-    </td>
-  </tr>
-</table>
-
-Responsável por infraestrutura, automação, confiabilidade e segurança operacional.
-
-**Atuação:**
-
-* CI/CD e automação
-* Containers e orquestração
-* Infraestrutura como Código
-* Monitoramento e observabilidade
-* Segurança de ambientes
-
----
-
-<table align="center">
-  <tr>
-    <td align="center" width="120">
-        <img
-          src="assets/Sentinel_FrontUX-UI_Logo.png"
-          width="192"
-          alt="Sentinel Front-End Team"
-        />
-    </td>
-    <td align="left">
-      <h1 style="margin: 0;">Front-End Dev Team</h1>
-    </td>
-  </tr>
-</table>
-
-Responsável pela experiência do usuário, interfaces e aplicações client-side.
-
-**Atuação:**
-
-* UX e UI Design
-* Dashboards e aplicações financeiras
-* Design Systems
-* Integração segura com APIs
+| Documento | Link |
+|---|---|
+| Política de Privacidade | [sentrifinance.com.br/privacidade](https://sentrifinance.com.br/privacidade) |
+| Termos de Uso | [sentrifinance.com.br/termos](https://sentrifinance.com.br/termos) |
+| Consentimentos | [sentrifinance.com.br/consentimentos](https://sentrifinance.com.br/consentimentos) |
 
 ---
 
 ## Segurança
 
-A segurança é tratada como **fundamento central** em todos os projetos do Sentinel Bank, aplicada desde o design até a operação.
+A segurança é **fundamento central** em todos os sistemas Sentinel — aplicada desde a concepção da arquitetura até a operação em produção.
 
-* Autenticação e autorização robustas
-* Criptografia de dados sensíveis
-* Segregação de responsabilidades
-* Auditoria e rastreabilidade
-* Conformidade com boas práticas do setor financeiro
+**Práticas adotadas:**
+- Autenticação e autorização robustas (OAuth2 / JWT)
+- Criptografia de dados em trânsito e em repouso
+- Auditoria e rastreabilidade completa de operações
+- Segregação de responsabilidades e princípio do menor privilégio
+- Conformidade com boas práticas do setor financeiro e proteção de dados (LGPD)
 
----
-
-## Documentação
-
-* Documentação de arquitetura
-* Diagramas técnicos (UML, C4, ER)
-* Fluxos de segurança
-* ADRs (Architecture Decision Records)
-* Padrões de desenvolvimento
+**Política de Segurança:** [sentrifinance.com.br/security](https://sentrifinance.com.br/security)
 
 ---
 
-## Informações Públicas
+## Canais de Comunicação
 
-* Site institucional: [https://sentinelbank.com.br](https://sentinelbank.com.br)
-* E-mail institucional: [contato@sentinelbank.com.br](mailto:contato@sentinelbank.com.br)
-* GitHub: [https://github.com/Sentinel-Bank](https://github.com/Sentinel-Bank)
-* LinkedIn: [https://linkedin.com/company/sentinel-bank](https://linkedin.com/company/sentinel-bank)
+| Área | Contato |
+|---|---|
+| CEO / Fundador | [raul.sentinel@sentrifinance.com.br](mailto:raul.sentinel@sentrifinance.com.br) |
+| CTO / Fundador | [ilto.martins@sentrifinance.com.br](mailto:ilto.martins@sentrifinance.com.br) |
+| CLO / Fundador | [alexandre.rezende@sentrifinance.com.br](mailto:alexandre.rezende@sentrifinance.com.br) |
+| Comercial & Parcerias | [comercial@sentrifinance.com.br](mailto:comercial@sentrifinance.com.br) |
+| Site | [sentrifinance.com.br](https://sentrifinance.com.br) |
+| GitHub | [github.com/Sentinel-Bank](https://github.com/Sentinel-Bank) |
 
 ---
-<p align="center">
-  <strong>Sentinel Bank © Tecnologia, Segurança e Engenharia Financeira</strong>
-</p>
 
----
+<table align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="left" valign="middle">
+      <img src="./assets/Sentri-Finance-New/Sentri Finance_Horizontal.webp" width="220" alt="Sentri Finance"/>
+    </td>
+    <td align="left" valign="middle" style="padding-left: 16px;">
+      <sub><strong>Sentinel Fintech Soluções © 2026</strong><br/>Tecnologia, Segurança e Engenharia Financeira</sub>
+    </td>
+  </tr>
+</table>
